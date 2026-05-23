@@ -1,0 +1,166 @@
+/* =========================================
+   style.css — Mise en forme de l'application
+   ========================================= */
+
+/* --- Corps de la page --- */
+body {
+  font-family: Arial, sans-serif; /* Police simple */
+  background-color: #f0f2f5;      /* Fond gris clair */
+  color: #333;                    /* Couleur du texte */
+  margin: 0;
+  padding: 20px;
+}
+
+/* --- Boîte centrale qui contient tout --- */
+.conteneur {
+  max-width: 900px;       /* Largeur maximale */
+  margin: 0 auto;         /* Centrer horizontalement */
+  background: white;
+  padding: 30px;
+  border-radius: 8px;     /* Coins arrondis */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Légère ombre */
+}
+
+/* --- Titre principal --- */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+/* --- Titres de section --- */
+h2 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db; /* Ligne bleue sous le titre */
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+/* --- Formulaire --- */
+form {
+  background: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+/* --- Chaque ligne du formulaire (label + champ) --- */
+.champ {
+  margin-bottom: 15px;
+}
+
+/* --- Les étiquettes (labels) --- */
+label {
+  display: block;           /* Chaque label sur sa propre ligne */
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* --- Les champs de saisie et la liste déroulante --- */
+input[type="text"],
+input[type="tel"],
+textarea,
+select {
+  width: 100%;              /* Prend toute la largeur */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;   /* Le padding ne dépasse pas la largeur */
+}
+
+/* --- Zone de texte (description) --- */
+textarea {
+  height: 80px;
+  resize: vertical;         /* L'utilisateur peut agrandir verticalement */
+}
+
+/* --- Bouton d'envoi du formulaire --- */
+button[type="submit"] {
+  background-color: #3498db; /* Bleu */
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;           /* La souris devient une main */
+  margin-top: 10px;
+}
+
+button[type="submit"]:hover {
+  background-color: #2980b9; /* Bleu plus foncé au survol */
+}
+
+/* --- Barre de recherche --- */
+#zone-recherche {
+  margin-bottom: 15px;
+}
+
+#zone-recherche input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* --- Tableau d'affichage des colis --- */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Supprimer les espaces entre les bordures */
+  margin-top: 10px;
+}
+
+/* --- Cellules du tableau (th = en-tête, td = données) --- */
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+/* --- En-tête du tableau --- */
+th {
+  background-color: #3498db;
+  color: white;
+}
+
+/* --- Lignes alternées pour mieux lire --- */
+tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+/* --- Badges de statut --- */
+.statut {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.statut-attente  { background: #fef3cd; color: #856404; } /* Jaune */
+.statut-cours    { background: #cce5ff; color: #004085; } /* Bleu  */
+.statut-livre    { background: #d4edda; color: #155724; } /* Vert  */
+
+/* --- Le Message de succès ou d'erreur est la --- */
+.message {
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.message-ok    { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.message-erreur { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+/* --- Texte quand le tableau est vide --- */
+.vide {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+  font-style: italic;
+}
